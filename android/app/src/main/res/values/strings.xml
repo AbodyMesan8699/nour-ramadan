@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نور رمضان</string>
+    <string name="developer_name">عبدالرحمن الحقلي</string>
+    <string name="developer_facebook">newalhaqli</string>
+    <string name="developer_facebook_url">https://www.facebook.com/newalhaqli</string>
+    <string name="notification_channel_prayers">تنبيهات مواقيت الصلاة</string>
+    <string name="notification_channel_prayers_desc">تذكير بأوقات الصلوات الخمس والسحور والإفطار</string>
+    <string name="notification_channel_adhkar">تذكير الأذكار</string>
+    <string name="notification_channel_adhkar_desc">تذكير يومي بأذكار الصباح والمساء والنوم والاستغفار</string>
+</resources>
